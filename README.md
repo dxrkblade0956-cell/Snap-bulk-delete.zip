@@ -1,0 +1,1 @@
+# Snap-bulk-delete.zip
